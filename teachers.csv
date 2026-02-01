@@ -1,0 +1,16 @@
+teacher_id,name,subject,phone,attendance
+T01,Rajesh Kumar,Mathematics,9876543101,94
+T02,Anita Sharma,Physics,9876543102,89
+T03,Suresh Singh,Chemistry,9876543103,92
+T04,Priya Verma,English Literature,9876543104,96
+T05,Neha Gupta,History,9876543105,88
+T06,Amit Saxena,Geography,9876543106,91
+T07,Deepak Mehta,Computer Science,9876543107,93
+T08,Kavita Yadav,Biology,9876543108,90
+T09,Vikas Rana,Hindi,9876543109,87
+T10,Manoj Joshi,Physical Education,9876543110,95
+T11,Shalini Mishra,Applied Maths,9876543111,90
+T12,Arun Kapoor,Environmental Science,9876543112,92
+T13,Rekha Chauhan,Grammar,9876543113,85
+T14,Nitin Ahuja,Civics,9876543114,91
+T15,Sunita Bansal,General Science,9876543115,89
